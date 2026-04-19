@@ -1,0 +1,2 @@
+# BD
+Estudio BASE DE DATOS SQL ORACLE
